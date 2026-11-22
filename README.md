@@ -1,5 +1,5 @@
 # RemindMe
-![RemindMe Logo](RemindMe_logo.png)
+![RemindMe Logo](backend/RemindMe_logo.png)
 
 
 ## Description
