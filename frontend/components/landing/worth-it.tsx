@@ -1,6 +1,10 @@
 import { HelpCircle, BellRing } from "lucide-react";
 
-const cards = [
+type Card =
+  | { icon: typeof HelpCircle; title: string; body: string[] }
+  | { icon: typeof HelpCircle; title: string; list: string[] };
+
+const cards: Card[] = [
   {
     icon: HelpCircle,
     title: "Quick question",
