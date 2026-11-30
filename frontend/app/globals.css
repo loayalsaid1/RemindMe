@@ -57,3 +57,20 @@ body {
     animation: none;
   }
 }
+
+/* Soft blink for the "old screenshots" note */
+@keyframes soft-blink {
+  0%, 100% { opacity: 0.35; }
+  50%      { opacity: 0.9; }
+}
+
+.animate-soft-blink {
+  animation: soft-blink 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soft-blink {
+    animation: none;
+    opacity: 0.7;
+  }
+}

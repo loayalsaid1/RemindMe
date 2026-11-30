@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Sparkles, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { OldShotsNote } from "./old-shots-note";
 
 const shots = [
   { src: "/landing/632884_888506.png", w: 1680, h: 1792 },
@@ -92,6 +93,7 @@ export function Hero() {
             ))}
           </div>
         </div>
+        <OldShotsNote />
       </div>
     </section>
   );
