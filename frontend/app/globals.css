@@ -3,6 +3,16 @@
 @import "../styles/theme.css";
 @import "../styles/surfaces.css";
 
+@theme inline {
+  --color-night-950: #070b14;
+  --color-night-900: #0d1526;
+  --color-night-850: #111c33;
+  --color-night-800: #16233c;
+  --color-line: #1f2c47;
+  --color-mist: #e6edf7;
+  --color-fog: #8b9bb4;
+}
+
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
@@ -26,4 +36,24 @@ body {
 
 .animate-slide-up {
   animation: slide-up 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Landing screenshot marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+.marquee-paused:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
 }
