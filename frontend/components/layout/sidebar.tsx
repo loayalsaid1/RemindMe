@@ -85,7 +85,7 @@ export function Sidebar({
                     <span className="text-xs text-muted-foreground">Current</span>
                   </div>
                   <div className="flex flex-col items-center">
-                    <div className="flex items-center gap-1 text-orange-400 streak-glow-orange">
+                    <div className="flex items-center gap-1 text-lamp streak-glow-lamp">
                       <Zap className="h-4 w-4" />
                       <span className="text-sm font-bold">{longestStreak}</span>
                     </div>
@@ -121,7 +121,7 @@ export function Sidebar({
 
         <nav className="relative z-10 mt-2 flex flex-col gap-1 p-2">
           <Button variant="ghost" size="sm" className="justify-start" asChild>
-            <Link href="/">
+            <Link href="/app">
               <Home className="h-4 w-4 shrink-0" />
               {!collapsed && <span className="ml-2">My Reminders</span>}
             </Link>

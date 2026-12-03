@@ -43,9 +43,11 @@ export function LoginForm() {
   return (
     <Card className="surface-auth w-full max-w-sm border-white/10">
       <CardHeader className="relative z-10 flex flex-col items-center gap-2">
-        <div className="logo-glow relative mx-auto h-14 w-48">
-          <Image src="/logo.png" alt="RemindMe" fill className="object-contain drop-shadow-lg" />
-        </div>
+        <Link href="/" aria-label="RemindMe home">
+          <div className="logo-glow relative mx-auto h-14 w-48">
+            <Image src="/logo.png" alt="RemindMe" fill className="object-contain drop-shadow-lg" />
+          </div>
+        </Link>
         <CardTitle className="text-xl">Welcome back</CardTitle>
         <CardDescription className="text-center">
           Welcome back to your daily reminders

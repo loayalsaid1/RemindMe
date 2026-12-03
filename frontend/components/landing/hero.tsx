@@ -27,7 +27,7 @@ export function Hero() {
       {/* grid texture */}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-[0.15] [background-image:linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_0%,black,transparent)]"
+        className="landing-grid pointer-events-none absolute inset-0 opacity-[0.15]"
       />
 
       <div className="relative mx-auto max-w-4xl px-4 pb-16 pt-32 text-center sm:px-6 md:pb-20 md:pt-40">

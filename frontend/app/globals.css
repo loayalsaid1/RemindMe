@@ -58,6 +58,15 @@ body {
   }
 }
 
+/* Landing hero grid texture */
+.landing-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black, transparent);
+}
+
 /* Soft blink for the "old screenshots" note */
 @keyframes soft-blink {
   0%, 100% { opacity: 0.35; }

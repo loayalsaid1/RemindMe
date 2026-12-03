@@ -4,9 +4,49 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 import { AppProviders } from "@/components/providers/app-providers";
 
+const siteUrl = "https://remindme-e-wall.vercel.app";
+
+const title = "RemindMe — Your personal E-Wall";
+const description =
+  "RemindMe is your personal E-Wall: capture ideas, principles, inspirations, and the whys you want to live with. Refresh them daily, and share them publicly.";
+
 export const metadata: Metadata = {
-  title: "RemindMe",
-  description: "Your daily reminders wall",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: title,
+    template: "%s · RemindMe",
+  },
+  description,
+  keywords: [
+    "reminders",
+    "daily reminders",
+    "vision board",
+    "quotes",
+    "motivational reminders",
+    "personal wall",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "RemindMe",
+    title,
+    description,
+    images: [
+      {
+        url: "/remindme-medium-card.jpeg",
+        alt: "RemindMe — your personal E-Wall",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/remindme-medium-card.jpeg"],
+  },
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,

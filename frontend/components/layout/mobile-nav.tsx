@@ -11,7 +11,7 @@ export function MobileNav() {
   const pathname = usePathname();
   const { data: user } = useCurrentUser();
 
-  const isHome = pathname === "/";
+  const isHome = pathname === "/app";
   const isDiscover = pathname.startsWith("/public");
   const isProfile = Boolean(
     user?.user_name && pathname.startsWith(`/user/${user.user_name}`)
@@ -31,7 +31,7 @@ export function MobileNav() {
     >
       {/* Home tab */}
       <Link
-        href="/"
+        href="/app"
         aria-current={isHome ? "page" : undefined}
         className={cn(
           "flex flex-1 flex-col items-center justify-center gap-1 py-2.5 text-xs transition-colors",
