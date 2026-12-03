@@ -1,23 +1,23 @@
 :root {
-  --background: 210 29% 24%;
-  --foreground: 210 20% 94%;
-  --card: 210 26% 29%;
-  --card-foreground: 210 20% 94%;
-  --popover: 210 26% 29%;
-  --popover-foreground: 210 20% 94%;
-  --primary: 180 42% 70%;
-  --primary-foreground: 210 29% 24%;
-  --secondary: 210 26% 35%;
-  --secondary-foreground: 210 20% 90%;
-  --muted: 210 26% 32%;
-  --muted-foreground: 210 15% 72%;
-  --accent: 180 42% 70%;
-  --accent-foreground: 210 29% 24%;
+  --background: 222 49% 10%;
+  --foreground: 214 63% 93%;
+  --card: 222 45% 13%;
+  --card-foreground: 214 63% 93%;
+  --popover: 222 45% 13%;
+  --popover-foreground: 214 63% 93%;
+  --primary: 180 47% 68%;
+  --primary-foreground: 222 60% 8%;
+  --secondary: 222 46% 16%;
+  --secondary-foreground: 214 50% 90%;
+  --muted: 222 46% 16%;
+  --muted-foreground: 215 25% 63%;
+  --accent: 222 40% 20%;
+  --accent-foreground: 214 50% 92%;
   --destructive: 0 72% 51%;
   --destructive-foreground: 0 0% 100%;
-  --border: 210 20% 38%;
-  --input: 210 26% 32%;
-  --ring: 180 42% 70%;
+  --border: 222 39% 20%;
+  --input: 222 39% 20%;
+  --ring: 180 47% 68%;
 }
 
 @theme inline {
@@ -45,6 +45,13 @@
   --color-ink-900: var(--ink-900);
   --color-ink-800: var(--ink-800);
   --color-ink-700: var(--ink-700);
+  --color-night-950: var(--night-950);
+  --color-night-900: var(--night-900);
+  --color-night-850: var(--night-850);
+  --color-night-800: var(--night-800);
+  --color-line: var(--line);
+  --color-mist: var(--mist);
+  --color-fog: var(--fog);
   --font-sans: var(--font-geist-sans), "Segoe UI", Arial, Helvetica, sans-serif;
   --font-mono: var(--font-geist-mono), monospace;
   --radius-sm: calc(var(--radius) - 4px);

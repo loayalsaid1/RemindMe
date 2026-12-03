@@ -3,16 +3,6 @@
 @import "../styles/theme.css";
 @import "../styles/surfaces.css";
 
-@theme inline {
-  --color-night-950: #070b14;
-  --color-night-900: #0d1526;
-  --color-night-850: #111c33;
-  --color-night-800: #16233c;
-  --color-line: #1f2c47;
-  --color-mist: #e6edf7;
-  --color-fog: #8b9bb4;
-}
-
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
@@ -56,6 +46,15 @@ body {
   .animate-marquee {
     animation: none;
   }
+}
+
+/* Landing hero grid texture */
+.landing-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black, transparent);
 }
 
 /* Soft blink for the "old screenshots" note */
