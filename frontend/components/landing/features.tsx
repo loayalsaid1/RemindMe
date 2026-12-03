@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Palette, Lock, MessagesSquare, Globe, Flame } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 type Feature = {
   title: string;
@@ -9,6 +10,7 @@ type Feature = {
   width: number;
   height: number;
   icon: typeof Palette;
+  iconClassName?: string;
 };
 
 const features: Feature[] = [
@@ -67,6 +69,7 @@ const features: Feature[] = [
     width: 363,
     height: 358,
     icon: Flame,
+    iconClassName: "text-lamp",
   },
 ];
 
@@ -116,7 +119,7 @@ export function Features() {
 
                 <div className={imageFirst ? "" : "md:order-1"}>
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand/10 text-brand">
-                    <feature.icon className="h-5 w-5" />
+                    <feature.icon className={cn("h-5 w-5", feature.iconClassName)} />
                   </div>
                   <h3 className="mt-5 text-2xl font-bold tracking-tight text-mist md:text-3xl">
                     {feature.title}

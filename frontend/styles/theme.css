@@ -42,6 +42,7 @@
   --color-ring: hsl(var(--ring));
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
+  --color-lamp: var(--lamp);
   --color-ink-900: var(--ink-900);
   --color-ink-800: var(--ink-800);
   --color-ink-700: var(--ink-700);

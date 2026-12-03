@@ -67,7 +67,7 @@ export function ProfileHeader({
           <div className="h-8 w-px bg-white/10" aria-hidden="true" />
 
           <div className="flex flex-col items-center">
-            <div className="flex items-center gap-1.5 text-orange-400 streak-glow-orange">
+            <div className="flex items-center gap-1.5 text-lamp streak-glow-lamp">
               <Zap className="h-5 w-5" />
               <span className="text-lg font-bold">{longestStreak}</span>
             </div>
