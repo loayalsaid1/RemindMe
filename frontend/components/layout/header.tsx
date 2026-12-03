@@ -56,7 +56,7 @@ export function Header({
     <div className="relative z-40">
       <header className="surface-header flex h-14 items-center justify-between gap-2 border-b border-white/10 px-3 sm:px-4 md:px-6">
         <div className="flex items-center gap-4">
-          <Link href="/" className="flex items-center gap-2 font-bold text-primary logo-link">
+          <Link href="/app" className="flex items-center gap-2 font-bold text-primary logo-link">
             <div className="logo-glow relative h-8 w-28 shrink-0 sm:w-32">
               <Image src="/logo.png" alt="RemindMe" fill className="object-contain drop-shadow" priority />
             </div>
@@ -65,7 +65,7 @@ export function Header({
           {/* Desktop nav links */}
           <nav className="hidden items-center gap-1 md:flex">
             <Button variant="ghost" size="sm" asChild>
-              <Link href="/" className="flex items-center gap-1">
+              <Link href="/app" className="flex items-center gap-1">
                 <Home className="h-4 w-4" />
                 <span>My Reminders</span>
               </Link>

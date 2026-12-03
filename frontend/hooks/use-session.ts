@@ -22,7 +22,7 @@ export function useLogin() {
     mutationFn: (draft: LoginDraft) => login(draft),
     onSuccess: (user) => {
       queryClient.setQueryData(queryKeys.auth.me, user);
-      router.push("/");
+      router.push("/app");
       router.refresh();
     },
   });

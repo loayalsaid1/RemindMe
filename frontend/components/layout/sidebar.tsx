@@ -121,7 +121,7 @@ export function Sidebar({
 
         <nav className="relative z-10 mt-2 flex flex-col gap-1 p-2">
           <Button variant="ghost" size="sm" className="justify-start" asChild>
-            <Link href="/">
+            <Link href="/app">
               <Home className="h-4 w-4 shrink-0" />
               {!collapsed && <span className="ml-2">My Reminders</span>}
             </Link>
